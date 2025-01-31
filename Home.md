@@ -1,4 +1,4 @@
-# # Minutes of Meeting - Group 2048
+# Minutes of Meeting - Group 2048
 
 
 ### Sprint#1 - Meeting 1
