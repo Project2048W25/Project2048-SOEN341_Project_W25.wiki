@@ -2,11 +2,11 @@
 
 
 ### Sprint#1 - Meeting 1
-Name: Group 2048
-Type of Meeting: lab session
-Date: 24 January 2025
-Time: 18:50 - 19:25
-Location: In lab
+Name: Group 2048 \
+Type of Meeting: lab session \
+Date: 24 January 2025 \
+Time: 18:50 - 19:25 \
+Location: In lab \
 
 **Attendees**
 Gloria (present)
