@@ -1,7 +1,7 @@
 # # Minutes of Meeting - Group 2048
 
 
-### Group2048_Sprint#1_Meeting2_31Jan2025
+### Sprint#1 - Meeting 1
 Name: Group 2048
 Type of Meeting: lab session
 Date: 24 January 2025
