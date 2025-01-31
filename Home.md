@@ -13,21 +13,21 @@ Gloria (present) \
 Khaled (present) \
 Vedang (present) \
 Kevin (present) \
-Bertin (absent) \
+Bertin (absent) 
 
-**Call to Order** \
-“Let’s begin! ” \
+**Call to Order** 
+“Let’s begin! ” 
 
-**Approval of Previous Minutes** \
-No previous minutes \
+**Approval of Previous Minutes** 
+No previous minutes 
 
-**Agenda Items** \
+**Agenda Items** 
 - Deciding on team name \
-- Decision on ways of communication within group \
+- Decision on ways of communication within group 
 
-**Votes** \
+**Votes** 
 - Voting on the team name  \
-- unanimous, everyone agreed to the team name, group 2048. \
+- unanimous, everyone agreed to the team name, group 2048. 
 
 **Reports** \
 - nothing to report \
