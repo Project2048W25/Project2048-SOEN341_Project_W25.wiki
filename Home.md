@@ -22,11 +22,11 @@ Bertin (absent)
 No previous minutes 
 
 **Agenda Items** 
-- Deciding on team name \
+- Deciding on team name 
 - Decision on ways of communication within group 
 
 **Votes** 
-- Voting on the team name  \
+- Voting on the team name  
 - unanimous, everyone agreed to the team name, group 2048. 
 
 **Reports** 
