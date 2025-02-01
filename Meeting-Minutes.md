@@ -75,7 +75,7 @@ New member added(William)! \
 Gloria worked on the README file \
 Vedang and Kevin worked on the User stories and Meeting minutes, organising Github \
 Bertin and Khaled worked on the Frontend \
-William worked organising github \
+William worked organising github 
 
 
 README file
