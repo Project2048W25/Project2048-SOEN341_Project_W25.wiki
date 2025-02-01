@@ -51,7 +51,7 @@ Name: Group 2048 \
 Type of Meeting: lab session \
 Date: 31 January 2025 \
 Time: 18:50 - 19:25 \
-Location: In lab \
+Location: In lab
 
 Attendees:
 Agasaro Gloria Teta (present) \
@@ -59,7 +59,7 @@ Khaled Daoud (present) \
 Vedang Dubey (present) \
 Huu Khoa Kevin Tran (present) \
 Bertin Mihigo Sano (present) \
-William (present) \
+William (present)
 
 **Call to Order:**
 Meeting called to order by Scrum master at 1800hrs
