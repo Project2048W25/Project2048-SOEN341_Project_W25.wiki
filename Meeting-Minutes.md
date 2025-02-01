@@ -55,11 +55,11 @@ Time: 18:50 - 19:25 \
 Location: In lab
 
 Attendees:
-Agasaro Gloria Teta (present) \
-Khaled Daoud (present) \
-Vedang Dubey (present) \
-Huu Khoa Kevin Tran (present) \
-Bertin Mihigo Sano (present) \
+Gloria (present) \
+Khaled (present) \
+Vedang (present) \
+Kevin (present) \
+Bertin (present) \
 William (present)
 
 **Call to Order:**
@@ -71,10 +71,9 @@ Previous meeting minutes were approved by all members
 
 **Agenda Items:**
 New member added(William)!
-Summarize agenda items
-Key points, decisions made, any action item assigned (include names)
 
-**README file including:**
+
+README file
 Description of the project
 Team members and roles
 Sprint Planning
@@ -90,7 +89,7 @@ Everyone approved meeting minutes of last week
 Need to work on Readme file, user stories
 
 **Reports:**
-Summary of any reports presented (code review, story point implementation)
+Summary of any reports presented (code review, story point implementation) \
 Important details and conclusions drawn
 
 
