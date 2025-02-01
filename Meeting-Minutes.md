@@ -71,11 +71,11 @@ Previous meeting minutes were approved by all members
 
 **Agenda Items:**
 We met with the TA and she informed us that we had not done enough for the week. So we quickly assigned tasks and got to it \
-New member added(William)!
-Gloria worked on the README file
-Vedang and Kevin worked on the User stories and Meeting minutes, organising Github
-Bertin and Khaled worked on the Frontend
-William worked organising github
+New member added(William)! \
+Gloria worked on the README file \
+Vedang and Kevin worked on the User stories and Meeting minutes, organising Github \
+Bertin and Khaled worked on the Frontend \
+William worked organising github \
 
 
 README file
