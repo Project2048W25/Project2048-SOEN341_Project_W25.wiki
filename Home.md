@@ -43,5 +43,3 @@ No open discussion points were raised by attendees
 
 **Signature** 
 Gloria: recorded the minutes 
-
-hi
