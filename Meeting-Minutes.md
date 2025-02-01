@@ -13,7 +13,8 @@ Gloria (present) \
 Khaled (present) \
 Vedang (present) \
 Kevin (present) \
-Bertin (absent) 
+Bertin (absent) \
+William (absent)
 
 **Call to Order** 
 “Let’s begin! ” 
