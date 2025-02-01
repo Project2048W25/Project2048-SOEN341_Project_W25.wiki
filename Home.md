@@ -23,7 +23,7 @@ No previous minutes
 
 **Agenda Items** 
 - Deciding on team name 
-- Decision on ways of communication within group 
+- Decision on ways of communication within group namely: Whatsapp
 
 **Votes** 
 - Voting on the team name  
@@ -42,7 +42,8 @@ No open discussion points were raised by attendees
 19:25 
 
 **Signature** 
-Gloria: recorded the minutes 
+Gloria,recorded the minutes 
+Secretary
 
 ### Sprint#1 - Meeting 2
 
@@ -57,7 +58,8 @@ Agasaro Gloria Teta (present) \
 Khaled Daoud (present) \
 Vedang Dubey (present) \
 Huu Khoa Kevin Tran (present) \
-Bertin Mihigo Sano (absent) \
+Bertin Mihigo Sano (present) \
+William (present) \
 
 **Call to Order:**
 Meeting called to order by Scrum master at 1800hrs
@@ -67,6 +69,7 @@ Meeting called to order by Scrum master at 1800hrs
 Previous meeting minutes were approved by all members
 
 **Agenda Items:**
+New member added(William)!
 Summarize agenda items
 Key points, decisions made, any action item assigned (include names)
 
@@ -97,13 +100,8 @@ Highlights of any open discussion points raised by attendees
 Date, time, location of next meeting
 
 **Adjournment:**
-{Time meeting ended}
+0725hrs
 
 **Signature:**
 Vedang,
 Secretary
-
-
-{Name & position of person who recorded the minutes
-Date they were finalized
-Secretary for the sprint}
