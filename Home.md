@@ -29,18 +29,18 @@ No previous minutes
 - Voting on the team name  \
 - unanimous, everyone agreed to the team name, group 2048. 
 
-**Reports** \
-- nothing to report \
+**Reports** 
+- nothing to report 
 
-**Open Forum or General Discussion:** \
-No open discussion points were raised by attendees \
+**Open Forum or General Discussion:** 
+No open discussion points were raised by attendees 
 
-**Next Meeting** \
-31 January 2025, within lab time (17:45-19:25) \
+**Next Meeting** 
+31 January 2025, within lab time (17:45-19:25) 
 
-**Adjournment** \
-19:25 \
+**Adjournment** 
+19:25 
 
-**Signature** \
+**Signature** 
 Gloria: recorded the minutes 
 
