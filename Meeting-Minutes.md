@@ -105,3 +105,9 @@ William (present)
 **Signature:**
 Vedang,
 Secretary
+
+### Sprint#1 - Meeting 3
+General meeting
+
+### Sprint#1 - Meeting 4
+Backend Subteam -meeting
