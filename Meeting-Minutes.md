@@ -230,7 +230,7 @@ General Meeting
 Name: Group 2048 \
 Type of Meeting: General Meeting \
 Date: 05 February 2025 \
-Time: 09:00 PM - ---- PM \
+Time: 09:00 PM - 9:35 PM \
 Location: Discord
 
 **Attendees:**\
@@ -288,7 +288,7 @@ William (present)
 **Next Meeting:**
 * Thursday
 
-**Adjournment:**: 09:30 PM
+**Adjournment:**: 09:35 PM
 
 **Signature:**
 Vedang,
