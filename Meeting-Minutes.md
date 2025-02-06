@@ -242,7 +242,7 @@ Bertin (present) \
 William (present)
 
 **Call to Order:**
-* Meeting called to order by Kevin at 09:02 PM
+* Meeting called to order by Scrum master(Gloria) at 09:02 PM
 
 
 **Approval of Previous Minutes:**
@@ -252,17 +252,27 @@ William (present)
 * Demo of Front end by Bertin
 * Finalising using incremental commits to update Frontend and Backend
 * Discussing elements on Figma page
+* Merging backend to front end.
+* Adding functionalities and fixing bugs
+
 
 
 * Completed tasks:
 * Organisation of Github and Discord server
 * Finalising using Supabase
 * Pages made on Figma by Gloria
+* Database created
+* User table created in database
 
 
 * In progress (to be discussed in next meeting):
 * Frontend
 * Backend
+* Cleaning up issues
+* Basics of dashboard
+* Sprint planning document and individual contribution document
+* Final adjustments for sprint #1
+* Compare work rubric
 
 
 **Votes:**
@@ -278,7 +288,7 @@ William (present)
 **Next Meeting:**
 * Thursday
 
-**Adjournment:**: 10:30 PM
+**Adjournment:**: 09:30 PM
 
 **Signature:**
 Vedang,
