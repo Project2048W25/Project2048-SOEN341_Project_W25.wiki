@@ -191,7 +191,8 @@ William (present)
 * Previous meeting minutes were approved by all members
 
 **Agenda Items:**
-* Discussion on which 
+* Discussion on which technologies to use for Backend developement
+* Evaluating choices and finalising the one to be used
 
 * Completed tasks:
 * * Organisation of Github and Discord server
