@@ -80,10 +80,10 @@ William (present)
 
 
 * In progress (to be discussed in next meeting):
-* * Sprint Planning
-* * All user stories for sprint 1
-* * Task breakdown in a document then created in GitHub
-* * Login Page
+* Sprint Planning
+* All user stories for sprint 1
+* Task breakdown in a document then created in GitHub
+* Login Page
 
 
 **Votes:**
@@ -143,10 +143,10 @@ William (present)
 
 
 * In progress (to be discussed in next meeting):
-* * Front end
-* * All user stories for sprint 1
-* * Task breakdown in a document then created in GitHub
-* * Login Page
+* Front end
+* All user stories for sprint 1
+* Task breakdown in a document then created in GitHub
+* Login Page
 
 
 **Votes:**
@@ -198,10 +198,10 @@ William (present)
 
 
 * In progress (to be discussed in next meeting):
-* * Front end
-* * All user stories for sprint 1
-* * Task breakdown in a document then created in GitHub
-* * Login Page
+* Front end
+* All user stories for sprint 1
+* Task breakdown in a document then created in GitHub
+* Login Page
 
 
 **Votes:**
