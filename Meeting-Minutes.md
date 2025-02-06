@@ -195,7 +195,7 @@ William (present)
 * Evaluating choices and finalising the one to be used
 
 * Completed tasks:
-* * Organisation of Github and Discord server
+* Organisation of Github and Discord server
 
 
 * In progress (to be discussed in next meeting):
