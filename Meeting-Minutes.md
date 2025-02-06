@@ -109,5 +109,116 @@ Secretary
 ### Sprint#1 - Meeting 3
 General meeting
 
+Name: Group 2048 \
+Type of Meeting: General meeting \
+Date: 03 February 2025 \
+Time: 21:00hrs - 21:46hrs \
+Location: Discord
+
+**Attendees:**\
+Gloria (present) \
+Khaled (absent) \
+Vedang (present) \
+Kevin (present) \
+Bertin (present) \
+William (present)
+
+**Call to Order:**
+* Meeting called to order by Scrum master(Gloria) at 2100hrs
+
+
+**Approval of Previous Minutes:**
+* Previous meeting minutes were approved by all members
+
+**Agenda Items:**
+* discussion on how to make a user an admin.
+* User stories discussion/feedback.
+* Discussion on backend procedures
+* discussiion and clarification regarding details of login page
+* discuss sprint plan and deliverables
+* split up tasks and assign to members
+
+* Completed tasks:
+* * Organisation of Github and Discord server
+
+
+* In progress (to be discussed in next meeting):
+* * Front end
+* * All user stories for sprint 1
+* * Task breakdown in a document then created in GitHub
+* * Login Page
+
+
+**Votes:**
+* Everyone approved meeting minutes of last week
+
+**Reports:**
+* Conclusion of meeting: more time needs to be spend on tasks assign to individuals for submission.
+
+
+**Open Forum or General Discussion:**
+* We need to complete the unfinished tasks as the due date is Friday, 07 Feb.
+
+**Next Meeting:**
+* Tuesday
+
+**Adjournment:**: 9:46 PM
+
+**Signature:**
+Vedang,
+Secretary
+
+
 ### Sprint#1 - Meeting 4
-Backend Subteam -meeting
+Backend Subteam - meeting
+
+Name: Group 2048 \
+Type of Meeting: Backend Subteam meeting \
+Date: 04 February 2025 \
+Time: 10:00 PM - 10:30 PM \
+Location: Discord
+
+**Attendees:**\
+Vedang (present) \
+Kevin (present) \
+William (present)
+
+**Call to Order:**
+* Meeting called to order by Kevin at 10:00 PM
+
+
+**Approval of Previous Minutes:**
+* Previous meeting minutes were approved by all members
+
+**Agenda Items:**
+* Discussion on which 
+
+* Completed tasks:
+* * Organisation of Github and Discord server
+
+
+* In progress (to be discussed in next meeting):
+* * Front end
+* * All user stories for sprint 1
+* * Task breakdown in a document then created in GitHub
+* * Login Page
+
+
+**Votes:**
+* Everyone approved meeting minutes of last week
+
+**Reports:**
+* Conclusion of meeting: more time needs to be spend on tasks assign to individuals for submission.
+
+
+**Open Forum or General Discussion:**
+* We need to complete the unfinished tasks as the due date is Friday, 07 Feb.
+
+**Next Meeting:**
+* Wednesday
+
+**Adjournment:**: 10:30 PM
+
+**Signature:**
+Vedang,
+Secretary
