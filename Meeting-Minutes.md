@@ -223,3 +223,63 @@ William (present)
 **Signature:**
 Vedang,
 Secretary
+
+### Sprint#1 - Meeting 5
+General Meeting
+
+Name: Group 2048 \
+Type of Meeting: General Meeting \
+Date: 05 February 2025 \
+Time: 09:00 PM - ---- PM \
+Location: Discord
+
+**Attendees:**\
+Gloria (present) \
+Khaled (present) \
+Vedang (present) \
+Kevin (present) \
+Bertin (present) \
+William (present)
+
+**Call to Order:**
+* Meeting called to order by Kevin at 09:02 PM
+
+
+**Approval of Previous Minutes:**
+* Previous meeting minutes were approved by all members
+
+**Agenda Items:**
+* Demo of Front end by Bertin
+* Finalising using incremental commits to update Frontend and Backend
+* Discussing elements on Figma page
+
+
+* Completed tasks:
+* Organisation of Github and Discord server
+* Finalising using Supabase
+* Pages made on Figma by Gloria
+
+
+* In progress (to be discussed in next meeting):
+* Frontend
+* Backend
+
+
+**Votes:**
+* None
+
+**Reports:**
+* Conclusion of meeting: more time needs to be spend on tasks assign to individuals for submission.
+
+
+**Open Forum or General Discussion:**
+* We need to complete the unfinished tasks as the due date is Friday, 07 Feb.
+
+**Next Meeting:**
+* Thursday
+
+**Adjournment:**: 10:30 PM
+
+**Signature:**
+Vedang,
+Secretary
