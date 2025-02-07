@@ -294,7 +294,7 @@ William (present)
 Vedang,
 Secretary
 
-### Sprint#1 - Meeting 1
+### Sprint#1 - Meeting 6
 Name: Group 2048 \
 Type of Meeting: lab session \
 Date: 6th January 2025 \
