@@ -1,6 +1,7 @@
 # Minutes of Meeting - Group 2048
 
 
+
 ### Sprint#1 - Meeting 1
 Name: Group 2048 \
 Type of Meeting: lab session \
@@ -310,7 +311,8 @@ Bertin (absent) \
 William (absent)
 
 **Call to Order**
-* “Let’s begin! ” 
+* “Let’s begin! ” 21:00 
+- 
 
 **Approval of Previous Minutes** 
 Yes
@@ -321,7 +323,7 @@ Yes
 - (Dashboard) Admin's View to create Teams
 - Login/Sign up demo from Backend (COMPLETED)
 - Clean up GitHub
-- Stuff on Github
+- Rubric Comparison
 
 **Votes** 
 * no votes taken
@@ -333,7 +335,6 @@ Yes
 *N/A
 
 **Next Meeting** 
-* 7 February 2025, 17:00-17:45
 * 7 February 2025, within lab time (17:45-19:25) 
 
 **Adjournment**: 23:00
