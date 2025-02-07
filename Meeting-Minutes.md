@@ -293,3 +293,50 @@ William (present)
 **Signature:**
 Vedang,
 Secretary
+
+### Sprint#1 - Meeting 1
+Name: Group 2048 \
+Type of Meeting: lab session \
+Date: 6th January 2025 \
+Time: 9:05-10:05 PM \
+Location: In lab 
+
+**Attendees**\
+Gloria (present) \
+Khaled (present) \
+Vedang (present) \
+Kevin (present) \
+Bertin (absent) \
+William (absent)
+
+**Call to Order**
+* “Let’s begin! ” 
+
+**Approval of Previous Minutes** 
+Yes
+
+**Agenda Items** 
+- Dashboard Front-End Review
+- Dashboard Functionalities to implement for Back-end
+- (Dashboard) Admin's View to create Teams
+- Login/Sign up demo from Backend (COMPLETED)
+- Clean up GitHub
+- Stuff on Github
+
+**Votes** 
+
+
+**Reports** 
+
+
+**Open Forum or General Discussion:** 
+
+
+**Next Meeting** 
+* 7 February 2025, 17:00-17:45
+* 7 February 2025, within lab time (17:45-19:25) 
+
+**Adjournment**: 23:00
+
+**Signature** 
+Vedang, recorded the minutes (Secretary)
