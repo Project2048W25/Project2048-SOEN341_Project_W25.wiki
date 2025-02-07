@@ -98,7 +98,7 @@ William (present)
 * We need to complete the unfinished tasks as the due date is Friday, 07 Feb.
 
 **Next Meeting:**
-* Monday
+* Monday at 9pm
 
 **Adjournment:**: 7:25pm
 
@@ -143,10 +143,10 @@ William (present)
 
 
 * In progress (to be discussed in next meeting):
-* Front end
-* All user stories for sprint 1
-* Task breakdown in a document then created in GitHub
-* Login Page
+* * Front end
+* * All user stories for sprint 1
+* * Task breakdown in a document then created in GitHub
+* * Login Page
 
 
 **Votes:**
@@ -195,14 +195,14 @@ William (present)
 * Evaluating choices and finalising the one to be used
 
 * Completed tasks:
-* Organisation of Github and Discord server
+* * Organisation of Github and Discord server
 
 
 * In progress (to be discussed in next meeting):
-* Front end
-* All user stories for sprint 1
-* Task breakdown in a document then created in GitHub
-* Login Page
+* * Front end
+* * All user stories for sprint 1
+* * Task breakdown in a document then created in GitHub
+* * Login Page
 
 
 **Votes:**
@@ -257,22 +257,22 @@ William (present)
 
 
 
-* Completed tasks:
-* Organisation of Github and Discord server
-* Finalising using Supabase
-* Pages made on Figma by Gloria
-* Database created
-* User table created in database
+*Completed tasks:
+* * Organisation of Github and Discord server
+* * Finalising using Supabase
+* * Pages made on Figma by Gloria
+* * Database created
+* *  User table created in database
 
 
 * In progress (to be discussed in next meeting):
-* Frontend
-* Backend
-* Cleaning up issues
-* Basics of dashboard
-* Sprint planning document and individual contribution document
-* Final adjustments for sprint #1
-* Compare work rubric
+* * Frontend
+* * Backend
+* * Cleaning up issues
+* * Basics of dashboard
+* * Sprint planning document and individual contribution document
+* * Final adjustments for sprint #1
+* * Compare work rubric
 
 
 **Votes:**
@@ -286,7 +286,7 @@ William (present)
 * We need to complete the unfinished tasks as the due date is Friday, 07 Feb.
 
 **Next Meeting:**
-* Thursday
+* Thursday at 9pm
 
 **Adjournment:**: 09:35 PM
 
@@ -324,13 +324,13 @@ Yes
 - Stuff on Github
 
 **Votes** 
-
+* no votes taken
 
 **Reports** 
-
+* nothing to report
 
 **Open Forum or General Discussion:** 
-
+*N/A
 
 **Next Meeting** 
 * 7 February 2025, 17:00-17:45
