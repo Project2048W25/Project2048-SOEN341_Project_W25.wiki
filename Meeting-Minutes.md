@@ -212,7 +212,6 @@ Vedang (Secretary)
 **Type of Meeting:** General Meeting  
 **Date:** 05 February 2025  
 **Time:** 21:00 - 21:35  
-**Location:** Discord  
 
 **Attendees**
 - **Present:** Gloria, Khaled, Vedang, Kevin, Bertin, William  
@@ -256,14 +255,12 @@ Vedang (Secretary)
 
 ## **Sprint #1 - Meeting 6**
 **Name:** Group 2048  
-**Type of Meeting:** Lab Session  
+**Type of Meeting:** General Meeting  
 **Date:** 06 February 2025  
 **Time:** 21:05 - 22:05  
-**Location:** In Lab  
 
 **Attendees**
-- **Present:** Gloria, Khaled, Vedang, Kevin  
-- **Absent:** Bertin, William  
+- **Present:** Gloria, Khaled, Vedang, Kevin, William,Bertin 
 
 **Call to Order**
 Meeting officially called to order at 21:05.  
@@ -280,9 +277,7 @@ Meeting officially called to order at 21:05.
 - **Rubric Comparison:** Evaluating work against grading criteria.  
 
 **Next Meeting**
-- **Date:** 07 February 2025  
-- **Time:** 17:45 - 19:25  
-- **Location:** In Lab  
+- Next Week (at convenience of everybody) 
 
 **Adjournment**
 Meeting adjourned at 22:05.  
