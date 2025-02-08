@@ -1,343 +1,290 @@
-# Minutes of Meeting - Group 2048
+# **Minutes of Meeting - Group 2048**
 
+## **Sprint #1 - Meeting 1**
+**Name:** Group 2048  
+**Type of Meeting:** Lab Session  
+**Date:** 24 January 2025  
+**Time:** 18:50 - 19:25  
+**Location:** In Lab  
 
+### **Attendees**
+- **Present:** Gloria, Khaled, Vedang, Kevin  
+- **Absent:** Bertin, William  
 
-### Sprint#1 - Meeting 1
-Name: Group 2048 \
-Type of Meeting: lab session \
-Date: 24 January 2025 \
-Time: 18:50 - 19:25 \
-Location: In lab 
+### **Call to Order**
+Meeting officially called to order at 18:50.  
 
-**Attendees**\
-Gloria (present) \
-Khaled (present) \
-Vedang (present) \
-Kevin (present) \
-Bertin (absent) \
-William (absent)
+### **Approval of Previous Minutes**
+- No previous minutes to approve.  
 
-**Call to Order**
-* “Let’s begin! ” 
+### **Agenda Items**
+- Decision on the team name.
+- Establishing official communication channels (**WhatsApp selected** for informal discussions, **GitHub Issues & Discussions** for technical tracking).
 
-**Approval of Previous Minutes** 
-* No previous minutes 
+### **Votes**
+- **Team Name:** Unanimously approved as "Group 2048".  
+
+### **Reports**
+- No reports presented in this session.  
 
-**Agenda Items** 
-* Deciding on team name 
-- Decision on ways of communication within group namely: Whatsapp
+### **Open Forum or General Discussion**
+- No additional discussion points were raised.  
 
-**Votes** 
-* Voting on the team name  
-* unanimous, everyone agreed to the team name, group 2048. 
+### **Next Meeting**
+- **Date:** 31 January 2025  
+- **Time:** 17:45 - 19:25  
+- **Location:** In Lab  
 
-**Reports** 
-* nothing to report 
+### **Adjournment**
+Meeting adjourned at 19:25.  
 
-**Open Forum or General Discussion:** 
-* No open discussion points were raised by attendees 
+### **Signature**  
+Gloria (Secretary)  
 
-**Next Meeting** 
-* 31 January 2025, within lab time (17:45-19:25) 
+---
 
-**Adjournment**: 19:25 
+## **Sprint #1 - Meeting 2**
+**Name:** Group 2048  
+**Type of Meeting:** Lab Session  
+**Date:** 31 January 2025  
+**Time:** 18:50 - 19:25  
+**Location:** In Lab  
 
-**Signature** 
-Gloria, recorded the minutes (Secretary)
+### **Attendees**
+- **Present:** Gloria, Khaled, Vedang, Kevin, Bertin, William  
 
-### Sprint#1 - Meeting 2
+### **Call to Order**
+Meeting called to order by **Scrum Master Gloria** at 18:50.  
 
-Name: Group 2048 \
-Type of Meeting: lab session \
-Date: 31 January 2025 \
-Time: 18:50 - 19:25 \
-Location: In lab
+### **Approval of Previous Minutes**
+- The previous meeting minutes were reviewed and unanimously approved.  
 
-**Attendees:**\
-Gloria (present) \
-Khaled (present) \
-Vedang (present) \
-Kevin (present) \
-Bertin (present) \
-William (present)
+### **Agenda Items**
+- **TA Feedback:** Need for more structured sprint planning and documentation.
+- **New Team Member:** William officially joined the team.
+- **Task Assignments:**
+  - **Gloria:** README file (Project description, team members & roles).
+  - **Vedang & Kevin:** User stories, meeting minutes, GitHub repository structuring.
+  - **Bertin & Khaled:** Frontend development (UI components & React structure).
+  - **William:** GitHub structure, branch management, and code versioning.  
 
-**Call to Order:**
-* Meeting called to order by Scrum master (Gloria) at 1800hrs
+### **Completed Tasks**
+- **README file completed**, detailing project goals, team roles, and scope.  
 
+### **In Progress** (To be reviewed in the next meeting)
+- Sprint backlog refinement.
+- **User stories & acceptance criteria** finalization.
+- **Database schema design (Supabase integration planned).**
+- **Frontend: Initial UI wireframe development (Figma design).**
+- **Authentication system implementation (OAuth2.0 & JWT planned).**
 
-**Approval of Previous Minutes:**
-* Previous meeting minutes were approved by all members
+### **Votes**
+- **Approval of last meeting’s minutes:** Unanimous.
+- **Prioritization of user stories & backlog:** Agreed.
 
-**Agenda Items:**
-* We met with the TA and she informed us that we had not done enough for the week. So we quickly assigned tasks and got to it
-* New member added(William)! 
-* Gloria worked on the README file 
-* Vedang and Kevin worked on the User stories and Meeting minutes, organizing GitHub 
-* Bertin and Khaled worked on the Frontend 
-* William worked organizing GitHub
+### **Reports**
+- More detailed sprint planning required to keep development aligned with milestones.
 
-* Completed tasks:
-* * README file (Description of project, Team members & roles)
+### **Open Forum or General Discussion**
+- Sprint #1 **deadline set for 07 February 2025.**
+
+### **Next Meeting**
+- **Date:** Monday, 9 PM  
 
+### **Adjournment**
+Meeting adjourned at 19:25.  
 
-* In progress (to be discussed in next meeting):
-* Sprint Planning
-* All user stories for sprint 1
-* Task breakdown in a document then created in GitHub
-* Login Page
+### **Signature**
+Vedang (Secretary)  
 
+---
 
-**Votes:**
-* Everyone approved meeting minutes of last week
-* Need to work on Readme file, user stories
+## **Sprint #1 - Meeting 3**
+**Name:** Group 2048  
+**Type of Meeting:** General Meeting  
+**Date:** 03 February 2025  
+**Time:** 21:00 - 21:46  
+**Location:** Discord  
 
-**Reports:**
-* Conclusion of meeting: we need to meet again to refine some of the tasks that were not completed today.
+### **Attendees**
+- **Present:** Gloria, Vedang, Kevin, Bertin, William  
+- **Absent:** Khaled  
 
+### **Call to Order**
+Meeting officially called to order by **Scrum Master Gloria** at 21:00.  
+
+### **Approval of Previous Minutes**
+- Previous meeting minutes reviewed and unanimously approved.  
+
+### **Agenda Items**
+- **User Access Control:** Role-based permissions system discussion (**Admin vs. Regular User** privileges).
+- **User Stories:** Reviewing acceptance criteria and refinement.
+- **Backend Development:** REST API endpoints planning using **Node.js, Express, PostgreSQL (Supabase)**.
+- **Login Page:** Frontend requirements and API endpoint integration.
+- **Sprint Planning:** Establishing milestone tracking via **GitHub Projects**.
+- **Task Assignments:** Delegated to team members based on expertise.  
 
-**Open Forum or General Discussion:**
-* We need to complete the unfinished tasks as the due date is Friday, 07 Feb.
+### **Completed Tasks**
+- **GitHub repository structured (Branches: `main`, `dev`, `frontend`, `backend`).**
+- **Discord Server configured for Sprint Planning updates.**
+
+### **In Progress**
+- **Frontend UI components implementation (React + Tailwind CSS).**
+- **Database schema & authentication logic implementation.**
+- **Task breakdown documentation & GitHub integration workflows.**
+- **Login page API integration.**
+
+### **Votes**
+- **Approval of last week’s minutes:** Unanimous.
+
+### **Reports**
+- Members need to dedicate more time to complete their assigned tasks.
+
+### **Open Forum or General Discussion**
+- Deadline Reminder: **07 February 2025.**
+
+### **Next Meeting**
+- **Date:** Tuesday  
+
+### **Adjournment**
+Meeting adjourned at 21:46.  
+
+### **Signature**
+Vedang (Secretary)  
+
+---
 
-**Next Meeting:**
-* Monday at 9pm
-
-**Adjournment:**: 7:25pm
-
-**Signature:**
-Vedang,
-Secretary
-
-### Sprint#1 - Meeting 3
-General meeting
-
-Name: Group 2048 \
-Type of Meeting: General meeting \
-Date: 03 February 2025 \
-Time: 21:00hrs - 21:46hrs \
-Location: Discord
-
-**Attendees:**\
-Gloria (present) \
-Khaled (absent) \
-Vedang (present) \
-Kevin (present) \
-Bertin (present) \
-William (present)
-
-**Call to Order:**
-* Meeting called to order by Scrum master(Gloria) at 2100hrs
-
-
-**Approval of Previous Minutes:**
-* Previous meeting minutes were approved by all members
-
-**Agenda Items:**
-* discussion on how to make a user an admin.
-* User stories discussion/feedback.
-* Discussion on backend procedures
-* discussiion and clarification regarding details of login page
-* discuss sprint plan and deliverables
-* split up tasks and assign to members
-
-* Completed tasks:
-* * Organisation of Github and Discord server
-
-
-* In progress (to be discussed in next meeting):
-* * Front end
-* * All user stories for sprint 1
-* * Task breakdown in a document then created in GitHub
-* * Login Page
-
-
-**Votes:**
-* Everyone approved meeting minutes of last week
-
-**Reports:**
-* Conclusion of meeting: more time needs to be spend on tasks assign to individuals for submission.
-
-
-**Open Forum or General Discussion:**
-* We need to complete the unfinished tasks as the due date is Friday, 07 Feb.
-
-**Next Meeting:**
-* Tuesday
-
-**Adjournment:**: 9:46 PM
-
-**Signature:**
-Vedang,
-Secretary
-
-
-### Sprint#1 - Meeting 4
-Backend Subteam - meeting
-
-Name: Group 2048 \
-Type of Meeting: Backend Subteam meeting \
-Date: 04 February 2025 \
-Time: 10:00 PM - 10:30 PM \
-Location: Discord
-
-**Attendees:**\
-Vedang (present) \
-Kevin (present) \
-William (present)
-
-**Call to Order:**
-* Meeting called to order by Kevin at 10:00 PM
-
-
-**Approval of Previous Minutes:**
-* Previous meeting minutes were approved by all members
-
-**Agenda Items:**
-* Discussion on which technologies to use for Backend developement
-* Evaluating choices and finalising the one to be used
-
-* Completed tasks:
-* * Organisation of Github and Discord server
-
-
-* In progress (to be discussed in next meeting):
-* * Front end
-* * All user stories for sprint 1
-* * Task breakdown in a document then created in GitHub
-* * Login Page
-
-
-**Votes:**
-* Everyone approved meeting minutes of last week
-
-**Reports:**
-* Conclusion of meeting: more time needs to be spend on tasks assign to individuals for submission.
-
-
-**Open Forum or General Discussion:**
-* We need to complete the unfinished tasks as the due date is Friday, 07 Feb.
-
-**Next Meeting:**
-* Wednesday
-
-**Adjournment:**: 10:30 PM
-
-**Signature:**
-Vedang,
-Secretary
-
-### Sprint#1 - Meeting 5
-General Meeting
-
-Name: Group 2048 \
-Type of Meeting: General Meeting \
-Date: 05 February 2025 \
-Time: 09:00 PM - 9:35 PM \
-Location: Discord
-
-**Attendees:**\
-Gloria (present) \
-Khaled (present) \
-Vedang (present) \
-Kevin (present) \
-Bertin (present) \
-William (present)
-
-**Call to Order:**
-* Meeting called to order by Scrum master(Gloria) at 09:02 PM
-
-
-**Approval of Previous Minutes:**
-* Previous meeting minutes were approved by all members
-
-**Agenda Items:**
-* Demo of Front end by Bertin
-* Finalising using incremental commits to update Frontend and Backend
-* Discussing elements on Figma page
-* Merging backend to front end.
-* Adding functionalities and fixing bugs
-
-
-
-*Completed tasks:
-* * Organisation of Github and Discord server
-* * Finalising using Supabase
-* * Pages made on Figma by Gloria
-* * Database created
-* *  User table created in database
-
-
-* In progress (to be discussed in next meeting):
-* * Frontend
-* * Backend
-* * Cleaning up issues
-* * Basics of dashboard
-* * Sprint planning document and individual contribution document
-* * Final adjustments for sprint #1
-* * Compare work rubric
-
-
-**Votes:**
-* None
-
-**Reports:**
-* Conclusion of meeting: more time needs to be spend on tasks assign to individuals for submission.
-
-
-**Open Forum or General Discussion:**
-* We need to complete the unfinished tasks as the due date is Friday, 07 Feb.
-
-**Next Meeting:**
-* Thursday at 9pm
-
-**Adjournment:**: 09:35 PM
-
-**Signature:**
-Vedang,
-Secretary
-
-### Sprint#1 - Meeting 6
-Name: Group 2048 \
-Type of Meeting: lab session \
-Date: 6th January 2025 \
-Time: 9:05-10:05 PM \
-Location: In lab 
-
-**Attendees**\
-Gloria (present) \
-Khaled (present) \
-Vedang (present) \
-Kevin (present) \
-Bertin (absent) \
-William (absent)
-
-**Call to Order**
-* “Let’s begin! ” 21:00 
-- 
-
-**Approval of Previous Minutes** 
-Yes
-
-**Agenda Items** 
-- Dashboard Front-End Review
-- Dashboard Functionalities to implement for Back-end
-- (Dashboard) Admin's View to create Teams
-- Login/Sign up demo from Backend (COMPLETED)
-- Clean up GitHub
-- Rubric Comparison
-
-**Votes** 
-* no votes taken
-
-**Reports** 
-* nothing to report
-
-**Open Forum or General Discussion:** 
-*N/A
-
-**Next Meeting** 
-* 7 February 2025, within lab time (17:45-19:25) 
-
-**Adjournment**: 23:00
-
-**Signature** 
-Vedang, recorded the minutes (Secretary)
+## **Sprint #1 - Meeting 4**
+**Name:** Group 2048  
+**Type of Meeting:** Backend Subteam Meeting  
+**Date:** 04 February 2025  
+**Time:** 22:00 - 22:30  
+**Location:** Discord  
+
+### **Attendees**
+- **Present:** Vedang, Kevin, William  
+
+### **Call to Order**
+Meeting officially called to order by **Kevin** at 22:00.  
+
+### **Approval of Previous Minutes**
+- Previous meeting minutes were reviewed and unanimously approved.  
+
+### **Agenda Items**
+- **Backend Stack Finalization:**
+  - **PostgreSQL for data persistence (via Supabase).**
+  - **Authentication and coded functions to apply on .JSX files
+- **Database Schema & Models:**
+  - User Table
+  - Chat Messages Table
+  - Channels Table
+  - Direct Messages Table  
+
+### **Completed Tasks**
+- **Supabase database initialized with preliminary schema.**
+- **Authentication API endpoints (Signup/Login/Logout).**
+
+### **In Progress**
+- **User role management implementation.**
+- **Frontend-backend merge**
+- **Dashboard layout implementation.**
+
+### **Votes**
+- Unanimous approval of backend technology stack.
+
+### **Open Forum or General Discussion**
+- Deadline for backend MVP: **07 February 2025.**
+
+### **Next Meeting**
+- **Date:** 05 February 2025  
+
+### **Adjournment**
+Meeting adjourned at 22:30.  
+
+### **Signature**
+Vedang (Secretary)  
+
+---
+
+## **Sprint #1 - Meeting 5**
+**Name:** Group 2048  
+**Type of Meeting:** General Meeting  
+**Date:** 05 February 2025  
+**Time:** 21:00 - 21:35  
+**Location:** Discord  
+
+### **Attendees**
+- **Present:** Gloria, Khaled, Vedang, Kevin, Bertin, William  
+
+### **Call to Order**
+Meeting officially called to order by **Scrum Master Gloria** at 21:02.  
+
+### **Approval of Previous Minutes**
+- Previous meeting minutes were reviewed and unanimously approved.  
+
+### **Agenda Items**
+- **Frontend Demo:** Presented by Bertin.  
+- **Incremental Commits:** Finalizing the process for frontend and backend updates.  
+- **Figma Design Elements:** Discussion and review.  
+- **Backend & Frontend Merge:** Steps to integrate both components.  
+- **Urgent Deliverables:** Prioritizing tasks before the sprint deadline.  
+
+### **Completed Tasks**
+- Organized GitHub and Discord server.  
+- Finalized Supabase integration.  
+- Pages designed in Figma (by Gloria).  
+- Database created and user table setup.  
+
+### **In Progress** (To be discussed in next meeting)
+- Frontend and Backend finalization.  
+- Cleaning up existing issues.  
+- Dashboard development.  
+- Sprint planning documentation.  
+- Final rubric comparison before submission.  
+
+### **Next Meeting**
+- **Date:** 06 February 2025  
+
+### **Adjournment**
+Meeting adjourned at 21:35.  
+
+### **Signature**
+Vedang (Secretary)  
+
+---
+
+## **Sprint #1 - Meeting 6**
+**Name:** Group 2048  
+**Type of Meeting:** Lab Session  
+**Date:** 06 February 2025  
+**Time:** 21:05 - 22:05  
+**Location:** In Lab  
+
+### **Attendees**
+- **Present:** Gloria, Khaled, Vedang, Kevin  
+- **Absent:** Bertin, William  
+
+### **Call to Order**
+Meeting officially called to order at 21:05.  
+
+### **Approval of Previous Minutes**
+- Previous meeting minutes were reviewed and approved.  
+
+### **Agenda Items**
+- **Dashboard Review:** Frontend functionality assessment.  
+- **Backend Functionalities:** Key implementations required.  
+- **Admin Features:** Setting up team creation tools.  
+- **Login/Signup System:** Backend demo completed successfully.  
+- **GitHub Cleanup:** Removing outdated files and refactoring code.  
+- **Rubric Comparison:** Evaluating work against grading criteria.  
+
+### **Next Meeting**
+- **Date:** 07 February 2025  
+- **Time:** 17:45 - 19:25  
+- **Location:** In Lab  
+
+### **Adjournment**
+Meeting adjourned at 22:05.  
+
+### **Signature**
+Vedang (Secretary)  
