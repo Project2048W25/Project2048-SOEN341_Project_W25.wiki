@@ -99,6 +99,114 @@ Vedang (Secretary)
 
 ---
 
+## **Sprint #1 - Meeting 3**
+**Name:** Group 2048  
+**Type of Meeting:** General Meeting  
+**Date:** 03 February 2025  
+**Time:** 21:00 - 21:46  
+**Location:** Discord  
+
+**Attendees**
+- **Present:** Gloria, Vedang, Kevin, Bertin, William  
+- **Absent:** Khaled  
+
+**Call to Order**
+Meeting officially called to order by **Scrum Master Gloria** at 21:00.  
+
+**Approval of Previous Minutes**
+- Previous meeting minutes reviewed and unanimously approved.  
+
+**Agenda Items**
+- **User Access Control:** Role-based permissions system discussion (**Admin vs. Regular User** privileges).
+- **User Stories:** Reviewing acceptance criteria and refinement.
+- **Backend Development:** REST API endpoints planning using **Node.js, Express, PostgreSQL (Supabase)**.
+- **Login Page:** Frontend requirements and API endpoint integration.
+- **Sprint Planning:** Establishing milestone tracking via **GitHub Projects**.
+- **Task Assignments:** Delegated to team members based on expertise.  
+
+**Completed Tasks**
+- **GitHub repository structured (Branches: `main`, `dev`, `frontend`, `backend`).**
+- **Discord Server configured for Sprint Planning updates.**
+
+**In Progress**
+- **Frontend UI components implementation (React + Tailwind CSS).**
+- **Database schema & authentication logic implementation.**
+- **Task breakdown documentation & GitHub integration workflows.**
+- **Login page API integration.**
+
+**Votes**
+- **Approval of last week’s minutes:** Unanimous.
+
+**Reports**
+- Members need to dedicate more time to complete their assigned tasks.
+
+**Open Forum or General Discussion**
+- Deadline Reminder: **07 February 2025.**
+
+**Next Meeting**
+- **Date:** Tuesday  
+
+**Adjournment**
+Meeting adjourned at 21:46.  
+
+**Signature**
+Vedang (Secretary)  
+
+---
+
+## **Sprint #1 - Meeting 4**
+**Name:** Group 2048  
+**Type of Meeting:** Backend Subteam Meeting  
+**Date:** 04 February 2025  
+**Time:** 22:00 - 22:30  
+**Location:** Discord  
+
+**Attendees**
+- **Present:** Vedang, Kevin, William  
+
+**Call to Order**
+Meeting officially called to order by **Kevin** at 22:00.  
+
+**Approval of Previous Minutes**
+- Previous meeting minutes were reviewed and unanimously approved.  
+
+**Agenda Items**
+- **Backend Stack Finalization:**
+  - **Node.js & Express.js for REST API.**
+  - **PostgreSQL for data persistence (via Supabase).**
+  - **JWT-based authentication.**
+- **Database Schema & Models:**
+  - User Table
+  - Chat Messages Table
+  - Channels Table
+  - Direct Messages Table  
+
+**Completed Tasks**
+- **Supabase database initialized with preliminary schema.**
+- **Authentication API endpoints (Signup/Login/Logout).**
+
+**In Progress**
+- **User role management implementation.**
+- **Frontend-backend API integration (Axios middleware setup).**
+- **Dashboard layout implementation.**
+
+**Votes**
+- Unanimous approval of backend technology stack.
+
+**Open Forum or General Discussion**
+- Deadline for backend MVP: **07 February 2025.**
+
+**Next Meeting**
+- **Date:** 05 February 2025  
+
+**Adjournment**
+Meeting adjourned at 22:30.  
+
+**Signature**
+Vedang (Secretary)  
+
+---
+
 ## **Sprint #1 - Meeting 5**
 **Name:** Group 2048  
 **Type of Meeting:** General Meeting  
