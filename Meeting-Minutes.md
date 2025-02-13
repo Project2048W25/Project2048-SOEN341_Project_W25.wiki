@@ -286,4 +286,49 @@ Meeting adjourned at 22:05.
 Vedang (Secretary)  
 
 ---
+## **Sprint #2 - Meeting 1**
+**Name:** Group 2048  
+**Type of Meeting:** General Meeting  
+**Date:** 12 February 2025  
+**Time:** 21:00 - 22:00  
 
+**Attendees**
+- **Present:** Gloria, Vedang, Kevin, William, Bertin 
+- **Absent:** Khaled (with excuse)
+
+**Call to Order**
+Meeting officially called to order at 21:00.  
+
+**Approval of Previous Minutes**
+* Previous meeting minutes were reviewed and approved.  
+
+**Agenda Items**
+- Completion of Sprint 1:
+  - All features done except implementing the backend of channels
+  - Making the dashboard more user-friendly and cleaner
+  - Complete the additional features:
+    - Forget password & Google sign-in (backend)
+- Sprint 2 progress (what should be done by Friday)
+  - Email TA for clarification about:
+    - CI/CD pipeline setup
+    - Team Code Review assessments
+  - Assigned tasks for this week:
+    - Kevin: rework the dashboard and implement backend of channels
+    - Gloria, Khaled: work on documentation of Sprint 2 (sprint planning)
+    - Khaled: CI/CD pipeline setup
+    - Bertin: work on the frontend of the messaging 
+    - Vedang, William: finish the backend of Google sign in & forget password
+
+**Votes**
+* unanimously voted William as the new scrum master
+
+**Next Meeting**
+* Friday during lab session
+
+**Adjournment**
+* Meeting adjourned at 22:00.  
+
+**Signature**
+Gloria (Secretary)  
+
+---
