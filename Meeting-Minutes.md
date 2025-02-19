@@ -212,6 +212,8 @@ Vedang (Secretary)
 **Type of Meeting:** General Meeting  
 **Date:** 05 February 2025  
 **Time:** 21:00 - 21:35  
+**Location:** Discord
+
 
 **Attendees**
 - **Present:** Gloria, Khaled, Vedang, Kevin, Bertin, William  
@@ -257,7 +259,9 @@ Vedang (Secretary)
 **Name:** Group 2048  
 **Type of Meeting:** General Meeting  
 **Date:** 06 February 2025  
-**Time:** 21:05 - 22:05  
+**Time:** 21:05 - 22:05 
+**Location:** Discord
+ 
 
 **Attendees**
 - **Present:** Gloria, Khaled, Vedang, Kevin, William,Bertin 
@@ -291,6 +295,8 @@ Vedang (Secretary)
 **Type of Meeting:** General Meeting  
 **Date:** 12 February 2025  
 **Time:** 21:00 - 22:00  
+**Location:** Discord
+
 
 **Attendees**
 - **Present:** Gloria, Vedang, Kevin, William, Bertin 
@@ -327,6 +333,52 @@ Meeting officially called to order at 21:00.
 
 **Adjournment**
 * Meeting adjourned at 22:00.  
+
+**Signature**
+Gloria (Secretary)  
+
+---
+## **Sprint #2 - Meeting 1**
+**Name:** Group 2048  
+**Type of Meeting:** General Meeting  
+**Date:** 12 February 2025  
+**Time:** 21:30 - 22:06  
+**Location:** Discord
+
+
+**Attendees**
+- **Present:** Gloria, Vedang, Kevin, William, Khaled
+- **Absent:** Bertin(with excuse)
+
+**Call to Order**
+Meeting officially called to order at 21:30.  
+
+**Approval of Previous Minutes**
+* Previous meeting minutes were reviewed and approved.  
+
+**Agenda Items**
+- Completion of Sprint 1:
+  - backend of Google sign-in
+  - implementation of channels
+  - sprint planning for sprint 2 (user stories & task breakdown)
+
+- in progress:
+  - Kevin: feature of being able to add friends (other users)
+  - Bertin: reviewing the pull request of messaging within channels, there are some conflicts (frontend)
+  - William: feature of messaging within channels (backend)
+  - Gloria: fix issues in the frontend of DMs 
+  - Kevin, William: implementing the backend of DMs
+  - Vedang, Khaled: modify the CI/CD pipeline
+  - William, Bertin: work on completing the feature of admin moderation feature
+
+**Votes**
+n/a
+
+**Next Meeting**
+* Wednesday at 22:00
+
+**Adjournment**
+* Meeting adjourned at 22:06.  
 
 **Signature**
 Gloria (Secretary)  
