@@ -338,10 +338,10 @@ Meeting officially called to order at 21:00.
 Gloria (Secretary)  
 
 ---
-## **Sprint #2 - Meeting 1**
+## **Sprint #2 - Meeting 2**
 **Name:** Group 2048  
 **Type of Meeting:** General Meeting  
-**Date:** 12 February 2025  
+**Date:** 18 February 2025  
 **Time:** 21:30 - 22:06  
 **Location:** Discord
 
