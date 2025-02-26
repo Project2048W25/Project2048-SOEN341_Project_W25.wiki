@@ -409,7 +409,7 @@ Meeting officially called to order at 21:15.
 
 - Completion of Sprint 1:
   - Kevin: feature of being able to add friends (other users)
-  - Bertin: reviewing the pull request of messaging within channels, there are some conflicts (frontend)
+  - Bertin: reviewed the pull request of messaging within channels 
 
 - in progress (should be done by Friday, after the break):
   - William: feature of messaging within channels (backend)
