@@ -384,3 +384,50 @@ n/a
 Gloria (Secretary)  
 
 ---
+---
+## **Sprint #2 - Meeting 3**
+**Name:** Group 2048  
+**Type of Meeting:** General Meeting  
+**Date:** 19 February 2025  
+**Time:** 21:15 - 22:00 
+**Location:** Discord
+
+
+**Attendees**
+- **Present:** Gloria, Vedang, Kevin, William, Khaled, Bertin
+
+**Call to Order**
+Meeting officially called to order at 21:15.  
+
+**Approval of Previous Minutes**
+* Previous meeting minutes were reviewed and approved.  
+
+**Agenda Items**
+- Reviewed the frontend & backend with requesting a friend request & adding friends
+- Demo-ed the frontend of channel texting
+- Fixed the user stories
+
+- Completion of Sprint 1:
+  - Kevin: feature of being able to add friends (other users)
+  - Bertin: reviewing the pull request of messaging within channels, there are some conflicts (frontend)
+
+- in progress (should be done by Friday, after the break):
+  - William: feature of messaging within channels (backend)
+  - Gloria: fix issues in the frontend of DMs 
+  - Kevin, William: implementing the backend of DMs
+  - Vedang, Khaled: modify the CI/CD pipeline
+  - William, Bertin: work on completing the feature of admin moderation feature
+
+**Votes**
+n/a
+
+**Next Meeting**
+* During the break
+
+**Adjournment**
+* Meeting adjourned at 22:00.  
+
+**Signature**
+Gloria (Secretary)  
+
+---
