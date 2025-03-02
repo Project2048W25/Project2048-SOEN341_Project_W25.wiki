@@ -384,7 +384,6 @@ n/a
 Gloria (Secretary)  
 
 ---
----
 ## **Sprint #2 - Meeting 3**
 **Name:** Group 2048  
 **Type of Meeting:** General Meeting  
@@ -407,7 +406,7 @@ Meeting officially called to order at 21:15.
 - Demo-ed the frontend of channel texting
 - Fixed the user stories
 
-- Completion of Sprint 1:
+- Completed:
   - Kevin: feature of being able to add friends (other users)
   - Bertin: reviewed the pull request of messaging within channels 
 
@@ -419,10 +418,10 @@ Meeting officially called to order at 21:15.
   - William, Bertin: work on completing the feature of admin moderation feature
 
 **Votes**
-n/a
+* n/a
 
 **Next Meeting**
-* During the break
+* During the break (Sunday)
 
 **Adjournment**
 * Meeting adjourned at 22:00.  
@@ -431,3 +430,49 @@ n/a
 Gloria (Secretary)  
 
 ---
+## **Sprint #2 - Meeting 4**
+**Name:** Group 2048  
+**Type of Meeting:** General Meeting  
+**Date:** 02 March 2025  
+**Time:** 17:00 - 17:30
+**Location:** Discord
+
+**Attendees**
+- **Present:** Gloria, Vedang, Kevin, William, Bertin
+- **Absent:** Khaled (with excuse)
+
+**Call to Order**
+Meeting officially called to order at 17:00.  
+
+**Approval of Previous Minutes**
+* Previous meeting minutes were reviewed and approved.  
+
+**Agenda Items**
+- Progress report: what has been completed or close to completion
+
+- since last meeting what has been completed or 90% done:
+  - Gloria: fixed the issues in the frontend of DMs, completed the frontend of DMs feature
+  - William: 90% done with the backend of DMs feature (debugging)
+  - Bertin: completed frontend of admin moderation (deleting messaging in text channels)
+
+- in progress (should be done by next meeting, Tuesday):
+  - William: implement the backend of admin moderation
+  - Kevin: merging the channels feature to work with the rest of the web functionalities & implementing the extra feature of logout
+  - Vedang, Khaled: modifying the CI/CD pipeline
+
+- next meeting will focus on:
+  - refining the documentation that is necessary for this sprint
+  - accessing that all features work completely
+
+**Votes**
+* next meeting time was unanimous chosen to be Tuesday (21h00) because most people have exams on Thursday
+
+**Next Meeting**
+* Tuesday at 21h00
+
+**Adjournment**
+* Meeting adjourned at 17:30.  
+
+**Signature**
+Gloria (Secretary)  
+
