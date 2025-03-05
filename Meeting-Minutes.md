@@ -476,3 +476,46 @@ Meeting officially called to order at 17:00.
 **Signature**
 Gloria (Secretary)  
 
+---
+## **Sprint #2 - Meeting 5**
+**Name:** Group 2048  
+**Type of Meeting:** General Meeting  
+**Date:** 04 March 2025  
+**Time:** 21:10 - 21:40
+**Location:** Discord
+
+**Attendees**
+- **Present:** Gloria, Vedang, Khaled, William, Bertin 
+- **Absent:** Kevin (with excuse)
+
+**Call to Order**
+Meeting officially called to order at 21:10.  
+
+**Approval of Previous Minutes**
+* Previous meeting minutes were reviewed and approved.  
+
+**Agenda Items**
+
+- since last meeting what has been completed or 90% done:
+  - Kevin: implement the backend of admin moderation
+  - William: completion of DM's backend
+  - Kevin: merging the channels feature to work with the rest of the web functionalities & implementing the extra feature of logout, and implementation of real time messaging 
+  - Vedang, Khaled: modifying the CI/CD pipeline
+
+- Overall, a few modifications are to be made to make the chats functionality seamless
+
+- Between today and next meeting, everyone is going to work on:
+  - updating their individual contribution documentation
+  - making sure that the numbering on the User Stories and Tasks is consistent with what they worked on 
+
+**Votes**
+* next meeting time was unanimous chosen to be Thursday (21h00)
+
+**Next Meeting**
+* Thursday at 21h00
+
+**Adjournment**
+* Meeting adjourned at 21:40.  
+
+**Signature**
+Gloria (Secretary) 
