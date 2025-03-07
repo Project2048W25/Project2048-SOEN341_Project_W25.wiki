@@ -509,10 +509,10 @@ Meeting officially called to order at 21:10.
   - making sure that the numbering on the User Stories and Tasks is consistent with what they worked on 
 
 **Votes**
-* next meeting time was unanimous chosen to be Thursday (21h00)
+* n/a
 
 **Next Meeting**
-* Thursday at 21h00
+* during lab section (17:45)
 
 **Adjournment**
 * Meeting adjourned at 21:40.  
