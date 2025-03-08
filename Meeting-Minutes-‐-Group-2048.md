@@ -1,4 +1,4 @@
-# **Minutes of Meeting - Group 2048**
+# **Minutes of Meeting - Sprint 1**
 
 ## **Sprint #1 - Meeting 1**
 **Name:** Group 2048  
@@ -288,6 +288,8 @@ Meeting adjourned at 22:05.
 
 **Signature**
 Vedang (Secretary)  
+
+# **Minutes of Meeting - Sprint 2**
 
 ---
 ## **Sprint #2 - Meeting 1**
