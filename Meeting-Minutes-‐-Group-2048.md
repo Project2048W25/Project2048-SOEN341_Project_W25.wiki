@@ -305,7 +305,7 @@ Vedang (Secretary)
 - **Absent:** Khaled (with excuse)
 
 **Call to Order**
-Meeting officially called to order at 21:00.  
+Meeting officially called to order at 21:00 by William (scrum master)  
 
 **Approval of Previous Minutes**
 * Previous meeting minutes were reviewed and approved.  
@@ -353,7 +353,7 @@ Gloria (Secretary)
 - **Absent:** Bertin(with excuse)
 
 **Call to Order**
-Meeting officially called to order at 21:30.  
+Meeting officially called to order at 21:30 by William (scrum master)  
 
 **Approval of Previous Minutes**
 * Previous meeting minutes were reviewed and approved.  
@@ -398,7 +398,7 @@ Gloria (Secretary)
 - **Present:** Gloria, Vedang, Kevin, William, Khaled, Bertin
 
 **Call to Order**
-Meeting officially called to order at 21:15.  
+Meeting officially called to order at 21:15 by William (scrum master)  
 
 **Approval of Previous Minutes**
 * Previous meeting minutes were reviewed and approved.  
@@ -444,7 +444,7 @@ Gloria (Secretary)
 - **Absent:** Khaled (with excuse)
 
 **Call to Order**
-Meeting officially called to order at 17:00.  
+Meeting officially called to order at 17:00 by William (scrum master) 
 
 **Approval of Previous Minutes**
 * Previous meeting minutes were reviewed and approved.  
@@ -491,7 +491,7 @@ Gloria (Secretary)
 - **Absent:** Kevin (with excuse)
 
 **Call to Order**
-Meeting officially called to order at 21:10.  
+Meeting officially called to order at 21:10 by William (scrum master)  
 
 **Approval of Previous Minutes**
 * Previous meeting minutes were reviewed and approved.  
