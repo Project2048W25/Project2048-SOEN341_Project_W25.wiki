@@ -521,3 +521,57 @@ Meeting officially called to order at 21:10 by William (scrum master)
 
 **Signature**
 Gloria (Secretary) 
+
+---
+# **Minutes of Meeting - Sprint 3**
+
+
+
+## **Sprint #3 - Meeting 1**
+**Name:** Group 2048
+**Type of Meeting:** Sprint Meeting
+**Date:** 2025-03-14
+**Time:**  5:45 PM
+**Location:**  Discord - online
+
+**Attendees**
+- **Present:** Bertin, Gloria, William, Kevin, Vedang, Khaled
+- **Absent:**  none
+
+**Call to Order**
+Meeting officially called to order at 5:50 PM.
+
+**Approval of Previous Minutes**
+- Pull requests #101 and #102
+
+**Agenda Items**
+- Tasks to do by `March 21st`, and distribution of tasks among team members
+- Already done work. See Pull Request #101 and #102
+- Discussed how to implement `User Presence & Status` feature
+- Fixing Login and Sign up CSS issues 
+- Emoji support 
+- How to implement message quoting
+- 
+
+**Votes**
+- N/A
+
+**Reports**
+- N/A
+
+**Open Forum or General Discussion**
+- Team feature to implement for Sprint #4
+- Add Unit Tests. To review by end of Sprint #3
+- 
+
+**Next Meeting**
+- **Date:** Tuesday, March 25th, 2025
+- **Time:** 9PM
+- **Location:** Discord - Online
+
+**Adjournment**
+Meeting adjourned at 6:40 PM.
+
+**Signature**
+Bertin M.S\.
+
