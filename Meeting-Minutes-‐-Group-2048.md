@@ -575,3 +575,54 @@ Meeting adjourned at 6:40 PM.
 **Signature**
 Bertin M.S\.
 
+---
+
+## **Sprint #3 - Meeting 2**
+**Name:** Group 2048
+**Type of Meeting:** Regular
+**Date:** March 19th, 2025
+**Time:** 9PM
+**Location:** Discord - Online
+
+**Attendees**
+- **Present:** Gloria. William, Vedang, Khaled, Bertin
+- **Absent:** Kevin 
+
+**Call to Order**
+Meeting officially called to order at 9PM.
+
+**Approval of Previous Minutes**
+
+
+**Agenda Items**
+- Emoji feature done
+- Pull Request #110
+- Pull Request for `TASK.15.2 [FRONT-END + BACK-END] PRESENCE INDICATOR` to be created by Gloria
+- Login & sign up redesign
+- status indicator [FRONT-END & BACK-END]. 100% done
+- **Tasks to do by March 21(Sprint #3)**
+    - TASK.15.3 75% done at the moment by William
+    - TASK.15.4 0% done  by Khaled & Vedang
+    - TASK.16.2 x% progress by Kevin
+    - Write Unit Tests for the entire projects. 0% done by Khaled 
+
+**Votes**
+- N/A
+
+**Reports**
+- N/A
+
+**Open Forum or General Discussion**
+- N/A
+
+**Next Meeting**
+- **Date:** Friday, March 21st, 2025
+- **Time:** Lab time @ 5:45 PM
+- **Location:** [Next Meeting Location]
+
+**Adjournment**
+Meeting adjourned at 9:35 PM.
+
+Bertin M.S.
+
+---
