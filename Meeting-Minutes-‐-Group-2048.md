@@ -528,17 +528,17 @@ Gloria (Secretary)
 
 
 ## **Sprint #3 - Meeting 1**
-**Name:** Group 2048
-**Type of Meeting:** Sprint Meeting
-**Date:** 2025-03-14
-**Time:**  5:45 PM
-**Location:**  Discord - online
+**Name:** Group 2048 <br>
+**Type of Meeting:** Sprint Meeting <br>
+**Date:** 2025-03-14 <br>
+**Time:**  5:45 PM <br>
+**Location:**  Discord - online <br>
 
 **Attendees**
 - **Present:** Bertin, Gloria, William, Kevin, Vedang, Khaled
 - **Absent:**  none
 
-**Call to Order**
+**Call to Order** <br>
 Meeting officially called to order at 5:50 PM.
 
 **Approval of Previous Minutes**
@@ -578,17 +578,17 @@ Bertin M.S\.
 ---
 
 ## **Sprint #3 - Meeting 2**
-**Name:** Group 2048
-**Type of Meeting:** Regular
-**Date:** March 19th, 2025
-**Time:** 9PM
-**Location:** Discord - Online
+**Name:** Group 2048 <br>
+**Type of Meeting:** Regular Team Meeting <br>
+**Date:** March 19th, 2025 <br>
+**Time:** 9PM <br>
+**Location:** Discord - Online <br>
 
 **Attendees**
 - **Present:** Gloria. William, Vedang, Khaled, Bertin
 - **Absent:** Kevin 
 
-**Call to Order**
+**Call to Order** <br>
 Meeting officially called to order at 9PM.
 
 **Approval of Previous Minutes**
@@ -625,4 +625,53 @@ Meeting adjourned at 9:35 PM.
 
 Bertin M.S.
 
+
 ---
+
+## **Sprint #3 - Meeting 3**
+**Name:** Group 2048 <br>
+**Type of Meeting:** Regular team meeting <br>
+**Date:** March 21st, 2025 <br>
+**Time:** 5:45 PM <br>
+**Location:** discord online <br>
+
+**Attendees**
+- **Present:** Bertin, Gloria, Vedang, William, Kevin, Khaled
+- **Absent:** none
+
+**Call to Order**
+Meeting officially called to order at 5:55 PM.
+
+
+
+**Agenda Items**
+- Sprint 3 finalization
+- Sprint 3 checkin with TA on Sunday, March 23rd
+- merged PR #112 `quoting/reply feature with highlights`
+- merged PR #118
+- merged PR #121
+- merged #119 
+
+**Open Forum or General Discussion**
+- Unique Feature by the Team 
+     - sharing pictures 
+     - message scheduling 
+     - in-chat calendar 
+-  Discussed Sprint 4 features & etc. 
+    - roles switching. TBD after sprint 3 demo
+    - 
+
+**Next Meeting**
+- **Date:** <br>
+- **Time:** [Next Meeting Time] <br>
+- **Location:** [Next Meeting Location] <br>
+
+**Adjournment** <br>
+Meeting adjourned at 6:25 PM.
+
+**Signature**
+Bertin M.S\.
+
+--- 
+
+## **Sprint #4 - Meeting ZZZ**
