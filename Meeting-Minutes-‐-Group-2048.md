@@ -643,14 +643,14 @@ Bertin M.S.
 Meeting officially called to order at 5:55 PM.
 
 
-
 **Agenda Items**
 - Sprint 3 finalization
-- Sprint 3 checkin with TA on Sunday, March 23rd
-- merged PR #112 `quoting/reply feature with highlights`
-- merged PR #118
-- merged PR #121
-- merged #119 
+- Sprint 3 demo with TA on Sunday, March 23rd at 10:15 am
+- all features have been completed: 
+   - merged PR #112 `quoting/reply feature with highlights`
+   - merged PR #118
+   - merged PR #121
+   - merged #119 
 
 **Open Forum or General Discussion**
 - Unique Feature by the Team 
@@ -662,16 +662,12 @@ Meeting officially called to order at 5:55 PM.
     - 
 
 **Next Meeting**
-- **Date:** <br>
-- **Time:** [Next Meeting Time] <br>
-- **Location:** [Next Meeting Location] <br>
+- **Date:** 23 March 2025
+- **Time:** After demo with TA <br>
+- **Location:** on discord <br>
 
 **Adjournment** <br>
 Meeting adjourned at 6:25 PM.
 
 **Signature**
 Bertin M.S\.
-
---- 
-
-## **Sprint #4 - Meeting ZZZ**
