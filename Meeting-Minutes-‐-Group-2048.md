@@ -1,7 +1,7 @@
 # **Minutes of Meeting - Sprint 1**
 
 ## **Sprint #1 - Meeting 1**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** Lab Session  
 **Date:** 24 January 2025  
 **Time:** 18:50 - 19:25  
@@ -44,7 +44,7 @@ Gloria (Secretary)
 ---
 
 ## **Sprint #1 - Meeting 2**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** Lab Session  
 **Date:** 31 January 2025  
 **Time:** 18:50 - 19:25  
@@ -100,7 +100,7 @@ Vedang (Secretary)
 ---
 
 ## **Sprint #1 - Meeting 3**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** General Meeting  
 **Date:** 03 February 2025  
 **Time:** 21:00 - 21:46  
@@ -155,7 +155,7 @@ Vedang (Secretary)
 ---
 
 ## **Sprint #1 - Meeting 4**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** Backend Subteam Meeting  
 **Date:** 04 February 2025  
 **Time:** 22:00 - 22:30  
@@ -208,7 +208,7 @@ Vedang (Secretary)
 ---
 
 ## **Sprint #1 - Meeting 5**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** General Meeting  
 **Date:** 05 February 2025  
 **Time:** 21:00 - 21:35  
@@ -256,7 +256,7 @@ Vedang (Secretary)
 ---
 
 ## **Sprint #1 - Meeting 6**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** General Meeting  
 **Date:** 06 February 2025  
 **Time:** 21:05 - 22:05 
@@ -293,7 +293,7 @@ Vedang (Secretary)
 
 ---
 ## **Sprint #2 - Meeting 1**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** General Meeting  
 **Date:** 12 February 2025  
 **Time:** 21:00 - 22:00  
@@ -341,7 +341,7 @@ Gloria (Secretary)
 
 ---
 ## **Sprint #2 - Meeting 2**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** General Meeting  
 **Date:** 18 February 2025  
 **Time:** 21:30 - 22:06  
@@ -387,7 +387,7 @@ Gloria (Secretary)
 
 ---
 ## **Sprint #2 - Meeting 3**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** General Meeting  
 **Date:** 19 February 2025  
 **Time:** 21:15 - 22:00 
@@ -433,7 +433,7 @@ Gloria (Secretary)
 
 ---
 ## **Sprint #2 - Meeting 4**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** General Meeting  
 **Date:** 02 March 2025  
 **Time:** 17:00 - 17:30
@@ -480,7 +480,7 @@ Gloria (Secretary)
 
 ---
 ## **Sprint #2 - Meeting 5**
-**Name:** Group 2048  
+**Name:** Project 2048  
 **Type of Meeting:** General Meeting  
 **Date:** 04 March 2025  
 **Time:** 21:10 - 21:40
@@ -528,7 +528,7 @@ Gloria (Secretary)
 
 
 ## **Sprint #3 - Meeting 1**
-**Name:** Group 2048 <br>
+**Name:** Project 2048 <br>
 **Type of Meeting:** Sprint Meeting <br>
 **Date:** 2025-03-14 <br>
 **Time:**  5:45 PM <br>
@@ -578,7 +578,7 @@ Bertin M.S\.
 ---
 
 ## **Sprint #3 - Meeting 2**
-**Name:** Group 2048 <br>
+**Name:** Project 2048 <br>
 **Type of Meeting:** Regular Team Meeting <br>
 **Date:** March 19th, 2025 <br>
 **Time:** 9PM <br>
@@ -629,7 +629,7 @@ Bertin M.S.
 ---
 
 ## **Sprint #3 - Meeting 3**
-**Name:** Group 2048 <br>
+**Name:** Project 2048 <br>
 **Type of Meeting:** Regular team meeting <br>
 **Date:** March 21st, 2025 <br>
 **Time:** 5:45 PM <br>
@@ -671,3 +671,97 @@ Meeting adjourned at 6:25 PM.
 
 **Signature**
 Bertin M.S\.
+
+---
+
+## **Sprint #3 - Meeting 4**
+**Name:** Project 2048 <br>
+**Type of Meeting:** Regular Team Meeting <br>
+**Date:** March 19th, 2025 <br>
+**Time:** 9PM <br>
+**Location:** Discord - Online <br>
+
+**Attendees**
+- **Present:** Gloria. William, Vedang, Khaled, Bertin
+- **Absent:** Kevin 
+
+**Call to Order** <br>
+Meeting officially called to order at 9PM.
+
+**Approval of Previous Minutes**
+
+
+**Agenda Items**
+- Emoji feature done
+- Pull Request #110
+- Pull Request for `TASK.15.2 [FRONT-END + BACK-END] PRESENCE INDICATOR` to be created by Gloria
+- Login & sign up redesign
+- status indicator [FRONT-END & BACK-END]. 100% done
+- **Tasks to do by March 21(Sprint #3)**
+    - TASK.15.3 75% done at the moment by William
+    - TASK.15.4 0% done  by Khaled & Vedang
+    - TASK.16.2 x% progress by Kevin
+    - Write Unit Tests for the entire projects. 0% done by Khaled 
+
+**Votes**
+- N/A
+
+**Reports**
+- N/A
+
+**Open Forum or General Discussion**
+- N/A
+
+**Next Meeting**
+- **Date:** Friday, March 21st, 2025
+- **Time:** Lab time @ 5:45 PM
+- **Location:** [Next Meeting Location]
+
+**Adjournment**
+Meeting adjourned at 9:35 PM.
+
+Bertin M.S.
+
+
+---
+
+## **Sprint #4 - Meeting 1**
+**Name:** Project 2048 <br>
+**Type of Meeting:** Regular team meeting <br>
+**Date:** March 24, 2025 <br>
+**Time:** 9:00 PM <br>
+**Location:** discord online <br>
+
+**Attendees**
+- **Present:** Bertin, Gloria, Vedang, William, Kevin, Khaled
+- **Absent:** none
+
+**Call to Order**
+Meeting officially called to order on 9:00 PM.
+
+
+**Agenda Items**
+- Decide roles for sprint 4.
+- Organize tasks for sprint sprint 4 features.
+- Split tasks according to team members' strengths.
+
+**Open Forum or General Discussion**
+- Features to be implemented:
+    - Media sharing
+    - Message scheduling
+
+- Roles:
+    - Scrum master: Vedang
+    - Product owner: Khaled
+    - Secretary: William
+
+**Next Meeting**
+- **Date:** 27 March 2025
+- **Time:** 9:00 PM <br>
+- **Location:** discord <br>
+
+**Adjournment** <br>
+Meeting adjourned at 9:40 PM.
+
+**Signature**
+William Ma
