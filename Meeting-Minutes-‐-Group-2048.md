@@ -722,9 +722,9 @@ Meeting adjourned at 9:35 PM.
 
 Bertin M.S.
 
+---
 # **Minutes of Meeting - Sprint 4**
 
----
 ## **Sprint #4 - Meeting 1**
 **Name:** Project 2048 <br>
 **Type of Meeting:** Regular team meeting <br>
