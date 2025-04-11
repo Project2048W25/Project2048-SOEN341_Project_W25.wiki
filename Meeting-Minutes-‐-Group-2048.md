@@ -727,7 +727,7 @@ Bertin M.S.
 
 ## **Sprint #4 - Meeting 1**
 **Name:** Project 2048 <br>
-**Type of Meeting:** Regular team meeting <br>
+**Type of Meeting:** Regular sprint meeting <br>
 **Date:** March 24, 2025 <br>
 **Time:** 9:00 PM <br>
 **Location:** discord online <br>
@@ -737,8 +737,7 @@ Bertin M.S.
 - **Absent:** none
 
 **Call to Order**
-Meeting officially called to order on 9:00 PM.
-
+Meeting officially called to order at 9:00 PM.
 
 **Agenda Items**
 - Decide roles for sprint 4.
@@ -762,6 +761,153 @@ Meeting officially called to order on 9:00 PM.
 
 **Adjournment** <br>
 Meeting adjourned at 9:40 PM.
+
+**Signature**
+William Ma
+
+## **Sprint #4 - Meeting 2**
+**Name:** Project 2048 <br>
+**Type of Meeting:** Regular sprint meeting <br>
+**Date:** March 27, 2025 <br>
+**Time:** 9:00 PM <br>
+**Location:** discord online <br>
+
+**Attendees**
+- **Present:** Bertin, Gloria, Vedang, William, Kevin, Khaled
+- **Absent:** none
+
+**Call to Order**
+Meeting officially called to order at 9:10 PM.
+
+**Agenda Items**
+- Assess task progress
+- Assess issues regarding current tasks
+- Assess remaining work to be completed for the sprint
+
+**Open Forum or General Discussion**
+- Feature completion:
+    - Media sharing: 60%
+    - Message scheduling: 40%
+    - Unit Tests: 15%
+
+**Next Meeting**
+- **Date:** 1 April 2025
+- **Time:** 9:00 PM <br>
+- **Location:** discord <br>
+
+**Adjournment** <br>
+Meeting adjourned at 9:37 PM.
+
+**Signature**
+William Ma
+
+## **Sprint #4 - Meeting 3**
+**Name:** Project 2048 <br>
+**Type of Meeting:** Regular sprint meeting <br>
+**Date:** April 1, 2025 <br>
+**Time:** 9:00 PM <br>
+**Location:** discord online <br>
+
+**Attendees**
+- **Present:** Bertin, Gloria, Vedang, William, Kevin, Khaled
+- **Absent:** none
+
+**Call to Order**
+Meeting officially called to order at 9:06 PM.
+
+**Agenda Items**
+- Assess task progress
+- Assess issues regarding current tasks
+- Assess remaining work to be completed for the sprint
+
+**Open Forum or General Discussion**
+- Feature completion:
+    - Media sharing: 90%
+    - Message scheduling: 70%
+    - Unit tests: 15%
+
+**Next Meeting**
+- **Date:** 4 April 2025
+- **Time:** 5:45 PM <br>
+- **Location:** lab meeting <br>
+
+**Adjournment** <br>
+Meeting adjourned at 9:51 PM.
+
+**Signature**
+William Ma
+
+## **Sprint #4 - Meeting 4**
+**Name:** Project 2048 <br>
+**Type of Meeting:** Regular sprint meeting <br>
+**Date:** April 4, 2025 <br>
+**Time:** 5:45 PM <br>
+**Location:** Lab Room <br>
+
+**Attendees**
+- **Present:** Gloria, Vedang, William, Kevin, Khaled
+- **Absent:** Bertin
+
+**Call to Order**
+Meeting officially called to order at 6:05 PM.
+
+**Agenda Items**
+- Assess task progress
+- Assess issues regarding current tasks
+- Assess remaining work to be completed for the sprint
+- Plan Presention
+- Split presentation tasks
+- Plan report
+- Split report tasks
+
+**Open Forum or General Discussion**
+- Feature completion:
+    - Media sharing: 100%
+    - Message scheduling: 90%
+    - Unit tests: 50%
+- Fix auto scroll issue
+- Fix realtime updates issue
+- Reorganize repo
+- Review code
+
+**Next Meeting**
+- **Date:** 8 April 2025
+- **Time:** 9:00 PM <br>
+- **Location:** discord online <br>
+
+**Adjournment** <br>
+Meeting adjourned at 7:00 PM.
+
+**Signature**
+William Ma
+
+## **Sprint #4 - Meeting 5**
+**Name:** Project 2048 <br>
+**Type of Meeting:** Presentation Preparation and Practice <br>
+**Date:** April 8, 2025 <br>
+**Time:** 9:00 PM <br>
+**Location:** discord online <br>
+
+**Attendees**
+- **Present:** Bertin, Gloria, Vedang, William, Kevin, Khaled
+- **Absent:** none
+
+**Call to Order**
+Meeting officially called to order at 9:05 PM.
+
+**Agenda Items**
+- Presentation practice and final adjustments
+
+**Open Forum or General Discussion**
+- Presentation ready
+
+**Next Meeting**
+- **Date:** 11 April 2025
+- **Time:** 5:45 PM <br>
+- **Location:** Lab Room <br>
+
+**Adjournment** <br>
+Meeting adjourned at 9:45 PM.
 
 **Signature**
 William Ma
