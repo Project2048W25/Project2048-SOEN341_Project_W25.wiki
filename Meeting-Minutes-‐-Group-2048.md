@@ -22,7 +22,7 @@ Meeting officially called to order at 18:50.
 - Establishing official communication channels (**WhatsApp selected** for informal discussions, **GitHub Issues & Discussions** for technical tracking).
 
 **Votes**
-- **Team Name:** Unanimously approved as "Group 2048".  
+- **Team Name:** Unanimously approved as "Project 2048".  
 
 **Reports**
 - No reports presented in this session.  
