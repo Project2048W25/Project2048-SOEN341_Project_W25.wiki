@@ -7,3 +7,4 @@
 4. [Repo: Project2048-SOEN341_Project_W25](https://github.com/Project2048W25/Project2048-SOEN341_Project_W25/)
 5. [Project Run Guide](https://github.com/Project2048W25/Project2048-SOEN341_Project_W25/blob/master/chathaven/README.md)
 6. [CI/CD](https://github.com/Project2048W25/Project2048-SOEN341_Project_W25/actions)
+7. [BUGS FIX REPAIR DOCUMENTATION](https://github.com/Project2048W25/Project2048-SOEN341_Project_W25/wiki/Code-Bugs-Repair)
