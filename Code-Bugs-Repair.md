@@ -1,5 +1,5 @@
 
-# 🛠️ Static Analysis Bug Fixes – Sprint 4
+# 🛠️ Static Analysis Bug Fixes
 
 As part of Sprint 4, we identified and resolved several code issues flagged by static analysis tools such as **SonarQube** and **ESLint**. This document outlines **five key bug fixes** applied across the ChatHaven codebase. Each fix includes the issue description, the linter tool used, before/after code, and associated commit info.
 
