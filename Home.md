@@ -6,4 +6,4 @@
 3. [meeting minutes template](https://github.com/Project2048W25/Project2048-SOEN341_Project_W25/wiki/meeting-minutes-template)
 4. [Repo: Project2048-SOEN341_Project_W25](https://github.com/Project2048W25/Project2048-SOEN341_Project_W25/)
 5. [Project Run Guide](https://github.com/Project2048W25/Project2048-SOEN341_Project_W25/blob/master/chathaven/README.md)
-6. [CI/CD](https://github.com/Project2048W25/Project2048-SOEN341_Project_W25/wiki/CI-CD)
+6. [CI/CD](https://github.com/Project2048W25/Project2048-SOEN341_Project_W25/actions)
