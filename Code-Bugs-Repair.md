@@ -12,14 +12,14 @@ As part of Sprint 4, we identified and resolved several code issues flagged by s
 **Issue ID:** SQ-UI-102  
 **Problem:** Message bubbles used inline styling, causing inconsistent layout across devices and violating accessibility standards.
 
-### 🔧 Before
+###  Before
 ```jsx
 <div style={{ marginBottom: "8px" }}>
   <div style={{ fontSize: "14px" }}>{msg.message}</div>
 </div>
 ```
 
-### ✨ After
+### After
 ```jsx
 <div className="message-bubble">
   <div className="message-text">{msg.message}</div>
@@ -31,13 +31,13 @@ As part of Sprint 4, we identified and resolved several code issues flagged by s
 
 ---
 
-## ✅ Fix 2: Login/Signup Password Toggle and Input Validation
+## Fix 2: Login/Signup Password Toggle and Input Validation
 
 **File:** `Login.jsx`, `Signup.jsx`  
 **Tool:** ESLint  
 **Issue:** The password visibility toggle only changed to `text` but never back to `password`. Input validation was also hardcoded.
 
-### 🔧 Before
+### Before
 ```jsx
 <img onClick={(e) => {
   const passwordField = e.target.previousSibling;
@@ -45,7 +45,7 @@ As part of Sprint 4, we identified and resolved several code issues flagged by s
 }} />
 ```
 
-### ✨ After
+### After
 ```jsx
 <img onClick={(e) => {
   const passwordField = e.target.previousSibling;
@@ -59,21 +59,21 @@ As part of Sprint 4, we identified and resolved several code issues flagged by s
 
 ---
 
-## ✅ Fix 3: Nested Quoting Crash in Direct Messages
+## Fix 3: Nested Quoting Crash in Direct Messages
 
 **File:** `MemberDM.jsx`  
 **Tool:** SonarQube  
 **Issue ID:** SQ-JSON-205  
 **Problem:** Replies that quoted messages with quotes caused JSON parsing to fail, breaking rendering.
 
-### 🔧 Before
+### Before
 ```js
 function parseChatMessage(message) {
   return JSON.parse(message);
 }
 ```
 
-### ✨ After
+### After
 ```js
 function parseChatMessage(message) {
   try {
@@ -93,20 +93,20 @@ function parseChatMessage(message) {
 
 ---
 
-## ✅ Fix 4: Last Seen Timestamp & Message Status Inconsistency
+## Fix 4: Last Seen Timestamp & Message Status Inconsistency
 
 **File:** `MembersList.jsx`  
 **Tool:** SonarQube  
 **Issue ID:** SQ-ASYNC-308  
 **Problem:** Race conditions and repeated state updates led to unreliable "away/online/offline" status and last_seen data.
 
-### 🔧 Before
+### Before
 ```js
 window.addEventListener("mousemove", handleActivity);
 window.addEventListener("keydown", handleActivity);
 ```
 
-### ✨ After
+### After
 ```js
 let debounceTimer;
 const handleActivity = () => {
@@ -124,14 +124,14 @@ window.addEventListener("keydown", handleActivity);
 
 ---
 
-## ✅ Fix 5: Quoting of Quotes Cleanup and Media Sanitization
+## Fix 5: Quoting of Quotes Cleanup and Media Sanitization
 
 **File:** `MemberDM.jsx`, `ChannelDM.jsx`  
 **Tool:** SonarQube  
 **Issue ID:** SQ-SEC-415  
 **Problem:** Messages quoted multiple times nested HTML unnecessarily, making them unreadable. Potential XSS if media was unsanitized.
 
-### 🔧 Before
+### Before
 ```js
 reply: {
   message: replyMessage.message,
@@ -139,7 +139,7 @@ reply: {
 }
 ```
 
-### ✨ After
+### After
 ```js
 reply: {
   message: originalMessage.replace(/(^"+|"+$)/g, ""),
@@ -153,7 +153,7 @@ reply: {
 
 ---
 
-## 📝 Summary of Commits
+##  Summary of Commits
 
 | Commit Hash | Description |
 |-------------|-------------|
@@ -165,13 +165,3 @@ reply: {
 
 ---
 
-## 📘 Appendix C Reference
-
-All bug fixes comply with the static analysis best practices in Appendix C, including:
-- Tool approval during tutorials
-- Baseline scans of code
-- Pre-commit hook support with `eslint`
-- SonarQube used for backend/static audits
-- Code committed with descriptive messages linking issues to reports
-
----
